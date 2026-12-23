@@ -8,6 +8,23 @@ I've spent 11+ years building and scaling multi-tenant B2B SaaS products end to 
 [![Email](https://img.shields.io/badge/Email-agarwalvikash209%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:agarwalvikash209@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-PDF-2E7D32?style=flat&logo=readthedocs&logoColor=white)](./Vikash_Agarwal_Resume.pdf)
 
+### Open source
+
+**[exposure_audit](https://github.com/vikashagarwal/exposure_audit)**, a Ruby gem I built and maintain
+
+[![Gem Version](https://img.shields.io/gem/v/exposure_audit?style=flat&logo=rubygems&logoColor=white)](https://rubygems.org/gems/exposure_audit)
+[![Downloads](https://img.shields.io/gem/dt/exposure_audit?style=flat)](https://rubygems.org/gems/exposure_audit)
+
+Lists the open vulnerabilities a Rails app is exposed to, and says whether the app really uses the vulnerable code or only has the package installed. It also flags risky changes in a gem update before you install it, and runs in CI as a GitHub Action or Docker image. [See a live demo report](https://vikashagarwal.github.io/exposure_audit/demo/).
+
+**Merged pull requests**
+
+- **Rails** [#60765](https://github.com/rails/rails/pull/60765): raise at boot on an invalid `config.action_dispatch.show_exceptions`, instead of silently treating it as `:all`.
+- **Rails** [#60761](https://github.com/rails/rails/pull/60761): document how to replace the deprecated open redirect setting when upgrading to Rails 8.1.
+- **RubyGems / Bundler** [#10264](https://github.com/ruby/rubygems/pull/10264): apply the cooldown for newly published versions to inline gemfiles and to plugins installed by `bundle update`.
+
+[All my merged pull requests to public repos →](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Avikashagarwal&type=pullrequests)
+
 ### What I do
 
 - **Rails upgrades.** Major-version upgrades of large Rails monoliths, planned and shipped without downtime.
