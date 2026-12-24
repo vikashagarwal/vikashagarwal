@@ -19,9 +19,14 @@ Lists the open vulnerabilities a Rails app is exposed to, and says whether the a
 
 **Merged pull requests**
 
+- **Rails** [#60774](https://github.com/rails/rails/pull/60774): fix a memory leak where every `render inline:` left behind a method name (a Symbol) that Ruby never frees.
 - **Rails** [#60765](https://github.com/rails/rails/pull/60765): raise at boot on an invalid `config.action_dispatch.show_exceptions`, instead of silently treating it as `:all`.
 - **Rails** [#60761](https://github.com/rails/rails/pull/60761): document how to replace the deprecated open redirect setting when upgrading to Rails 8.1.
 - **RubyGems / Bundler** [#10264](https://github.com/ruby/rubygems/pull/10264): apply the cooldown for newly published versions to inline gemfiles and to plugins installed by `bundle update`.
+- **CSV** [#458](https://github.com/ruby/csv/pull/458): generate CSV with non-ASCII separators such as `•` without an encoding error, which had broken `CSV::Table#to_csv` since 3.3.8.
+- **redis-client** [#344](https://github.com/redis-rb/redis-client/pull/344): stop one dropped TLS connection from causing false timeout errors on healthy connections in the same thread, when using the hiredis driver.
+- **pdf-reader** [#682](https://github.com/yob/pdf-reader/pull/682): read UTF-8 text from PDF 2.0 files correctly, so titles, outlines and form fields no longer come out garbled.
+- **write_xlsx** [#136](https://github.com/cxn03651/write_xlsx/pull/136): make writing many links to a worksheet much faster: 20,000 URLs now take 0.13 seconds instead of 20.5.
 
 [All my merged pull requests to public repos →](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Avikashagarwal&type=pullrequests)
 
